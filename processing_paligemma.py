@@ -138,3 +138,6 @@ class PaliGemmaProcessor:
                 padding=padding,
                 truncation=truncation
             )
+            return_values = {"pixel_values" : pixel_values, **inputs}
+
+            return return_values
